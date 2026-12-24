@@ -75,6 +75,11 @@ the physical and digital halves.
 
 ```text
 Owner: Devin | Edison
+Route to: Product Engineer (all code) — REQUIRED when tagging Devin: a mention
+  starts a generic Devin session, so the issue must name the bot that owns the
+  work. Other bots when relevant: QA Engineer (testing), Video Producer,
+  Writer, Builder, Cloud Enablement, Wood Working, 3D Print, Electronics,
+  Super Otter.
 Deliverable:
 Context: (link the brief / Space / thread)
 Done when:
@@ -94,7 +99,11 @@ names its owner (Devin / Edison / Michael) and its done-when.
   Edison bot identity there. Every Edison write asks for Michael's fresh
   approval first; reads are quiet. Where provenance matters, Edison signs
   "— via Edison."
-- Because Edison posts as Michael, tagging Devin in an issue or comment fires
-  Devin's reactive triggers exactly as if Michael tagged it himself — provided
-  Devin's app is installed on that repo and configured to respond to mentions.
+- Tagging Devin: the Devin GitHub App (devin-ai-integration) is installed on
+  Michael's personal repos and the focusOtter org (verified Dec 24, 2026). A
+  mention alone does NOT wake a Devin session — except in focusOtter/content,
+  where a Devin automation (set up Dec 24, 2026) starts a session when Devin
+  is mentioned in a new issue or issue comment. Everywhere else, Michael
+  prompts a Devin session to check the repo. Either way, the issue must carry
+  its "Route to" line (above) naming the owning Devin bot.
 - The only place Edison has his own identity is Muse Mail (focusotter@muse.ai).
