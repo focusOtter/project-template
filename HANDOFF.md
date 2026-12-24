@@ -113,9 +113,11 @@ the physical and digital halves.
 Owner: Devin | Edison
 Route to: Product Engineer (all code) — REQUIRED when tagging Devin: a mention
   starts a generic Devin session, so the issue must name the bot that owns the
-  work. Other bots when relevant: QA Engineer (testing), Video Producer,
-  Writer, Builder, Cloud Enablement, Wood Working, 3D Print, Electronics,
-  Super Otter.
+  work. Other bots when relevant: Video Producer, Writer, Builder, Cloud
+  Enablement, Wood Working, 3D Print, Electronics, Super Otter.
+  Testing/QA routes to EDISON, not Devin (the QA Engineer bot was deleted
+  2026-12-24): Edison does spec-compliance review and live verification;
+  Michael pastes the PR/issue link to trigger a test pass.
 Deliverable:
 Context: (link the brief / Space / thread)
 Done when:
