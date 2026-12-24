@@ -15,6 +15,26 @@ surface. This file ships with every project repo so the model travels with the w
   them off.
 - Michael is the router; Edison and Devin are specialists who hand off through
   artifacts (repos, Drive folders, Spaces), not back-and-forth conversation.
+- **Planning is a Michael + Edison collab.** Edison drafts the plan and sets up
+  the board; Devin reviews the plan, then builds it out. (Michael, 2026-12-24)
+
+## Architecture
+
+```mermaid
+flowchart LR
+    M["Michael — router<br/>decisions, approvals, real-world actions"]
+    E["Edison (Muse)<br/>planning, specs, docs, content,<br/>life ops, research"]
+    D["Devin<br/>code — always<br/>Product Engineer + specialist bots"]
+    R[("GitHub repo + board<br/>source of truth")]
+    G[("Google Drive<br/>shared notes & media")]
+    M -->|"briefs, decides"| E
+    M -->|"prompts sessions<br/>outside focusOtter/content"| D
+    E -->|"files issues: specs +<br/>Route to lines"| R
+    D -->|"reviews plan, builds,<br/>opens PRs"| R
+    E <-->|"docs, assets"| G
+    D <-->|"docs, files"| G
+    R -.->|"mention automation<br/>(focusOtter/content only)"| D
+```
 
 ## The one-line rule
 
@@ -38,6 +58,22 @@ surface. This file ships with every project repo so the model travels with the w
 
 Projects *move* between modes — a one-off that Michael loves graduates to
 parametric, same as a prototype graduating to a product.
+
+```mermaid
+flowchart TD
+    A["New task or idea"] --> B{"Ends in a PR with a<br/>spec + review gate?"}
+    B -->|"yes"| D1["Devin"]
+    B -->|"no"| C{"One-off / exploratory /<br/>creative?"}
+    C -->|"yes"| E1["Edison"]
+    C -->|"no — parametric /<br/>repeatable"| D1
+    E1 --> F{"Output needs to live in<br/>a repo or versioned store?"}
+    F -->|"yes"| D1
+    F -->|"no — chat, files, life"| E1
+    E1 --> G{"Prototype proved valuable?"}
+    G -->|"yes — graduates"| D1
+    G -->|"no"| H["Done with Edison"]
+    D1 --> I["PR → review → Done"]
+```
 
 ## Who owns what
 
@@ -88,7 +124,8 @@ Review gate: (PR / Michael approves in thread / none)
 
 ### Board shape
 
-One project board per repo, set up when Michael briefs Devin on goals.
+One project board per repo, set up by Edison during the planning pass with
+Michael; Devin reviews the plan, then builds against the board.
 Columns: `Backlog` → `Ready` (brief complete, owner named) → `In progress` →
 `Review` (PR or Michael's approval) → `Done`. A task is only "Ready" when it
 names its owner (Devin / Edison / Michael) and its done-when.

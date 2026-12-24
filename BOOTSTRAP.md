@@ -38,11 +38,17 @@ Private only when Michael says so for that specific project.
       added). Edison verifies his own read access; Michael confirms Devin's
       side when he briefs it.
 
-## What Michael does next
+## What happens next
 
-1. Chat with Devin: lay out the project's goals, get the **project board** set
-   up (`Backlog → Ready → In progress → Review → Done`).
-2. First live test on a new repo: have Edison tag Devin on a small real task
+1. **Plan with Edison.** Michael and Edison lay out the project's goals and
+   the plan together. Edison sets up the **project board**
+   (`Backlog → Ready → In progress → Review → Done`) and files the starter
+   issues from the plan.
+2. **Devin reviews the plan.** Edison hands the plan to Devin (an issue with a
+   Route-to line) for a feasibility review before any building starts.
+3. **Devin builds it out.** Once the plan is reviewed, Devin implements
+   against the board. Edison handles content, docs, and everything around it.
+4. First live test on a new repo: have Edison tag Devin on a small real task
    and confirm Devin reacts — that validates the whole handoff before the
    workflow depends on it.
 
